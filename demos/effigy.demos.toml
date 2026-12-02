@@ -11,7 +11,7 @@
 [tasks."demo:vst2-scan-smoke"]
 description = "Verify VST2 fixture discovery through the CLAP factory."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-host-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-scan-smoke" },
@@ -25,7 +25,7 @@ run = [
 [tasks."demo:vst2-host-audio-smoke"]
 description = "Verify bridged VST2 audio processing in the host harness."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-host-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-host-audio-smoke" },
@@ -39,7 +39,7 @@ run = [
 [tasks."demo:vst2-host-threaded-smoke"]
 description = "Check that threaded VST2 lifecycle calls do not block the host."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-host-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-host-threaded-smoke" },
@@ -53,7 +53,7 @@ run = [
 [tasks."demo:vst2-gui-smoke"]
 description = "Open and script the VST2 editor on the live macOS window path."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-gui-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-gui-smoke" },
@@ -67,7 +67,7 @@ run = [
 [tasks."demo:vst2-gui-param-state-smoke"]
 description = "Verify parameter and state round-tripping with the GUI fixture."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-gui-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-gui-param-state-smoke" },
@@ -81,7 +81,7 @@ run = [
 [tasks."demo:vst2-gui-preview-ui-state-smoke"]
 description = "Exercise editor state changes through the diagnostic preview path."
 group = "Demos"
-visibility = "internal"
+visibility = "public"
 run = [
   { task = "demo:build:vst2-gui-stack" },
   { run = "mkdir -p .effigy/demo/artifacts/vst2-gui-preview-ui-state-smoke" },
